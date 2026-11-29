@@ -74,6 +74,7 @@ def build_deeplog(config: DeeplogModelConfig) -> Any:
             activation="tanh" if is_final else config.activation,
             return_sequences=not is_final,
             name=f"lstm_{index + 1}",
+            use_cudnn=False,
         )(hidden)
 
     probabilities = keras.layers.Dense(

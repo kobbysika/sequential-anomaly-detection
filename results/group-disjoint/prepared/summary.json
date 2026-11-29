@@ -1,0 +1,27 @@
+{
+  "seed": 42,
+  "overlapping_group_ids": 0,
+  "vocabulary_size": 266,
+  "partitions": {
+    "train": {
+      "groups": 6956,
+      "windows": 1306884
+    },
+    "val_normal": {
+      "groups": 1490,
+      "windows": 281554
+    },
+    "val_anomalous": {
+      "groups": 1139,
+      "windows": 156468
+    },
+    "test_normal": {
+      "groups": 1492,
+      "windows": 284602
+    },
+    "test_anomalous": {
+      "groups": 1139,
+      "windows": 189417
+    }
+  }
+}
